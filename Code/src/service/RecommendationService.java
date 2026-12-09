@@ -112,7 +112,7 @@ public class RecommendationService {
         // =================================================
         // ACTIVITY MULTIPLIER
         //
-        // This is intentionally simple for the class project.
+        // 
         // =================================================
 
         double caloriesPerPound;
