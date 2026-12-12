@@ -30,3 +30,16 @@ Stand Up:
 - Who: Mason L Holden, Pedro Curiel, Malik Mitchell
 - Where: in-person
 - What: progress updates, next steps
+
+Sprint 4:
+Stand Up:
+- When: 11/25/2026 2:20 - 2:30
+- Who: Mason L Holden, Pedro Curiel, Malik Mitchell
+- Where: in-person
+- What: progress updates, next steps, finalization
+
+Stand Up:
+- When: 12/2/2026 2:20 - 2:30
+- Who: Mason L Holden, Pedro Curiel, Malik Mitchell
+- Where: in-person
+- What: progress updates, next steps, testing, presentation, finalization and future plans
