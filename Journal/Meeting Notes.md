@@ -31,7 +31,7 @@ Stand Up:
 - Where: in-person
 - What: progress updates, next steps
 
-Sprint 4:
+Sprint 5:
 Stand Up:
 - When: 11/25/2026 2:20 - 2:30
 - Who: Mason L Holden, Pedro Curiel, Malik Mitchell
